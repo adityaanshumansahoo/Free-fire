@@ -1,0 +1,78 @@
+[
+  {
+    "id": "s1",
+    "name": "Team FireStorm",
+    "gameMode": "Battle Royale",
+    "createdDate": "2026-06-28",
+    "status": "Active",
+    "userId": "1",
+    "players": [
+      {
+        "name": "Jane Doe",
+        "uid": "1029384756",
+        "mobile": "8888888888",
+        "gender": "Female",
+        "screenshot": "https://images.unsplash.com/photo-1612287230202-1bf1d85d1bdf?auto=format&fit=crop&w=150&q=80"
+      },
+      {
+        "name": "Alex Mercer",
+        "uid": "7722119933",
+        "mobile": "9876543210",
+        "gender": "Male",
+        "screenshot": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=150&q=80"
+      },
+      {
+        "name": "Kelly Swift",
+        "uid": "8844331122",
+        "mobile": "9812345670",
+        "gender": "Female",
+        "screenshot": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=150&q=80"
+      },
+      {
+        "name": "Maxim Elite",
+        "uid": "4499882211",
+        "mobile": "9000111222",
+        "gender": "Male",
+        "screenshot": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=150&q=80"
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "name": "Shadow CS 4v4",
+    "gameMode": "Clash Squad",
+    "createdDate": "2026-06-29",
+    "status": "Active",
+    "userId": "1",
+    "players": [
+      {
+        "name": "Jane Doe",
+        "uid": "1029384756",
+        "mobile": "8888888888",
+        "gender": "Female",
+        "screenshot": ""
+      },
+      {
+        "name": "Chronos Free",
+        "uid": "3322115544",
+        "mobile": "9112233445",
+        "gender": "Male",
+        "screenshot": ""
+      },
+      {
+        "name": "Kelly Swift",
+        "uid": "8844331122",
+        "mobile": "9812345670",
+        "gender": "Female",
+        "screenshot": ""
+      },
+      {
+        "name": "Maxim Elite",
+        "uid": "4499882211",
+        "mobile": "9000111222",
+        "gender": "Male",
+        "screenshot": ""
+      }
+    ]
+  }
+]

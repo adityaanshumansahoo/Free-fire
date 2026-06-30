@@ -1,0 +1,112 @@
+[
+  {
+    "id": "t1",
+    "title": "Bermuda Championship Cup",
+    "description": "The ultimate showdown on Bermuda. Register your squad and battle against the top teams of the region. Survival is the key to glory.",
+    "banner": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+    "mode": "Squad Battle Royale",
+    "map": "Bermuda",
+    "date": "2026-07-02",
+    "time": "19:00",
+    "entryFee": 100,
+    "prizePool": 10000,
+    "registrationOpen": "2026-06-20",
+    "registrationClose": "2026-07-01",
+    "maxTeams": 48,
+    "status": "upcoming",
+    "prizes": {
+      "first": 5000,
+      "second": 3000,
+      "third": 2000
+    },
+    "rules": [
+      "No hacks or third-party plugins allowed.",
+      "Squad players must register using their exact Free Fire UID.",
+      "Teaming up with enemy teams will lead to instant disqualification.",
+      "Room details will be shared on the Registered Matches page 15 minutes before start.",
+      "Screenshot of the final placement screen is required to report results."
+    ],
+    "roomId": "",
+    "roomPassword": ""
+  },
+  {
+    "id": "t2",
+    "title": "Clash Squad Masters (CS-4v4)",
+    "description": "Fast-paced Clash Squad battle to test your close combat reflexes and team coordination. Direct knockouts.",
+    "banner": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80",
+    "mode": "Clash Squad",
+    "map": "Kalahari",
+    "date": "2026-07-05",
+    "time": "15:00",
+    "entryFee": 50,
+    "prizePool": 4000,
+    "registrationOpen": "2026-06-25",
+    "registrationClose": "2026-07-04",
+    "maxTeams": 16,
+    "status": "upcoming",
+    "prizes": {
+      "first": 2500,
+      "second": 1000,
+      "third": 500
+    },
+    "rules": [
+      "Standard Clash Squad settings (1500 HP/Coins).",
+      "Character skills enabled. No double sniper allowed.",
+      "Any toxic behavior in lobby will lead to immediate match ban."
+    ],
+    "roomId": "FF-CS-9921",
+    "roomPassword": "csgo"
+  },
+  {
+    "id": "t3",
+    "title": "Bermuda Live Fire Arena",
+    "description": "Ongoing epic battles on Bermuda. Watch it live or join if you are registered.",
+    "banner": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=800&q=80",
+    "mode": "Squad Battle Royale",
+    "map": "Bermuda",
+    "date": "2026-06-30",
+    "time": "18:00",
+    "entryFee": 20,
+    "prizePool": 2000,
+    "registrationOpen": "2026-06-15",
+    "registrationClose": "2026-06-29",
+    "maxTeams": 48,
+    "status": "live",
+    "prizes": {
+      "first": 1200,
+      "second": 500,
+      "third": 300
+    },
+    "rules": [
+      "Ensure your game client is up to date."
+    ],
+    "roomId": "FF-LIVE-7731",
+    "roomPassword": "play"
+  },
+  {
+    "id": "t4",
+    "title": "Purgatory Legends Cup",
+    "description": "Weekly championship cup that concluded successfully. Check out the leaderboard results.",
+    "banner": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=80",
+    "mode": "Squad Battle Royale",
+    "map": "Purgatory",
+    "date": "2026-06-28",
+    "time": "20:00",
+    "entryFee": 40,
+    "prizePool": 5000,
+    "registrationOpen": "2026-06-10",
+    "registrationClose": "2026-06-27",
+    "maxTeams": 32,
+    "status": "completed",
+    "prizes": {
+      "first": 3000,
+      "second": 1500,
+      "third": 500
+    },
+    "rules": [
+      "Rules are closed for this tournament."
+    ],
+    "roomId": "FF-OLD-4411",
+    "roomPassword": "done"
+  }
+]

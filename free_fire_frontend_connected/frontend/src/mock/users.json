@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "name": "Jane Doe",
+    "mobile": "8888888888",
+    "uid": "1029384756",
+    "gender": "Female",
+    "password": "password",
+    "role": "user",
+    "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=Jane"
+  },
+  {
+    "id": "2",
+    "name": "Admin Pro",
+    "mobile": "9999999999",
+    "uid": "9999999999",
+    "gender": "Male",
+    "password": "admin",
+    "role": "admin",
+    "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=Admin"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "logo": "🔥 FF ARENA",
+  "name": "Free Fire Arena Esports",
+  "primaryColor": "#a855f7",
+  "secondaryColor": "#00f0ff",
+  "footerText": "© 2026 Free Fire Arena Esports. All rights reserved. Not affiliated with Garena.",
+  "socialLinks": {
+    "telegram": "https://t.me/freefire_arena",
+    "whatsapp": "https://wa.me/919999999999",
+    "youtube": "https://youtube.com/c/freefire_arena",
+    "instagram": "https://instagram.com/freefire_arena"
+  },
+  "privacyPolicy": "We collect user registration inputs including in-game UIDs and mobile numbers strictly for custom room allocations. Player rosters are shared in the match details page. We do not sell or lease player contact info.",
+  "termsOfService": "By register, you certify that all squad details are true and no emulator plugins are active. Entry fees are strictly non-refundable unless the tournament is cancelled by admin.",
+  "aboutText": "Free Fire Arena Esports is the premier regional custom tournament platform. Hosting daily scrims, squad battles, Clash Squad brackets, and high-stakes cash events with direct UPI verification.",
+  "contactEmail": "support@ffarena.gg",
+  "contactPhone": "+91 99999 99999",
+  "upiId": "esportsarena@upi",
+  "qrCode": "https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=upi://pay?pa=esportsarena@upi&pn=FreeFireArena&am=100&cu=INR"
+}

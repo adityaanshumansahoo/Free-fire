@@ -1,0 +1,14 @@
+[
+  {
+    "id": "r1",
+    "tournamentId": "t4",
+    "tournamentTitle": "Purgatory Legends Cup",
+    "userId": "1",
+    "squadName": "Team FireStorm",
+    "position": 2,
+    "kills": 18,
+    "winningAmount": 1500,
+    "status": "Completed",
+    "publishedAt": "2026-06-29T12:00:00.000Z"
+  }
+]

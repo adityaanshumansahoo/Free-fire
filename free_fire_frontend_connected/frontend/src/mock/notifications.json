@@ -1,0 +1,29 @@
+[
+  {
+    "id": "n1",
+    "userId": "1",
+    "title": "Payment Approved!",
+    "message": "Your registration for the Bermuda Live Fire Arena has been approved. You are good to go!",
+    "type": "payment_approved",
+    "read": false,
+    "createdAt": "2026-06-29T10:20:00.000Z"
+  },
+  {
+    "id": "n2",
+    "userId": "1",
+    "title": "Room ID Released",
+    "message": "Room details are now available for Bermuda Live Fire Arena. Room ID: FF-LIVE-7731, Pass: play.",
+    "type": "room_released",
+    "read": false,
+    "createdAt": "2026-06-30T17:45:00.000Z"
+  },
+  {
+    "id": "n3",
+    "userId": "all",
+    "title": "Welcome to Free Fire Arena!",
+    "message": "We have launched our new custom tournament portal. Build your squad, join tournaments, and win cash prizes!",
+    "type": "info",
+    "read": true,
+    "createdAt": "2026-06-25T08:00:00.000Z"
+  }
+]

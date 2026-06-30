@@ -1,0 +1,28 @@
+[
+  {
+    "id": "p1",
+    "userId": "1",
+    "tournamentId": "t1",
+    "tournamentTitle": "Bermuda Championship Cup",
+    "squadId": "s1",
+    "squadName": "Team FireStorm",
+    "utr": "123456789012",
+    "screenshot": "https://images.unsplash.com/photo-1612287230202-1bf1d85d1bdf?auto=format&fit=crop&w=150&q=80",
+    "fee": 100,
+    "status": "Pending",
+    "submittedAt": "2026-06-29T14:32:00.000Z"
+  },
+  {
+    "id": "p2",
+    "userId": "1",
+    "tournamentId": "t3",
+    "tournamentTitle": "Bermuda Live Fire Arena",
+    "squadId": "s2",
+    "squadName": "Shadow CS 4v4",
+    "utr": "987654321098",
+    "screenshot": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=150&q=80",
+    "fee": 20,
+    "status": "Approved",
+    "submittedAt": "2026-06-28T10:15:00.000Z"
+  }
+]
